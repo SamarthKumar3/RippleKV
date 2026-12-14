@@ -1,0 +1,11 @@
+services:
+  ripple:
+    build: .
+    ports: ["127.0.0.1:6379:6379"]
+    environment:
+      AOF_PATH: /data/ripple.aof
+    volumes:
+      - journal:/data
+    mem_limit: 256m
+volumes:
+  journal:

@@ -1,0 +1,5 @@
+/target
+.env
+*.aof
+__pycache__/
+*.log
